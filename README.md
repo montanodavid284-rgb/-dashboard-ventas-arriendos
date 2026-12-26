@@ -1,6 +1,8 @@
 # Power BI Sales & Rentals Dashboard
 
 Interactive Power BI dashboard analyzing sales and rental performance for a Colombian real estate portfolio.
+
+
 ![Dashboard Preview](dashboard-preview.png)
 
 ## Business Questions
