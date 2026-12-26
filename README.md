@@ -1,17 +1,29 @@
-# Dashboard Ventas & Arriendos
+# Power BI Sales & Rentals Dashboard
 
-Dashboard en Power BI para analizar ventas y arriendos de propiedades en Colombia.
+Interactive Power BI dashboard analyzing sales and rental performance for a Colombian real estate portfolio.
 
-## Qué tiene
-- Total Ventas: 45M
-- Total Propiedades: 20
-- Precio Promedio: 2.23M
-- Gráfico de barras por Ciudad
-- Gráfico donut por Tipo de Propiedad
+## Business Questions
+- What are total sales and rentals, and how are they trending?
+- Which cities and property types drive the most revenue?
+- Where is vacancy highest, and why?
 
-## Herramientas
-- Power BI
-- Excel / CSV
+## Key KPIs
+- Total Sales
+- Total Rentals
+- Average Price
+- Vacancy Rate
+- Sales by City / Property Type
 
-## Autor
-Gabriel Montaño
+## Tools
+- Power BI Desktop
+- DAX measures
+- Power Query for data cleaning and modeling
+
+## Insights
+- Cali leads in total sales volume
+- Sales concentrate in a few high-performing cities
+- Rental performance varies significantly by property type
+
+## Files
+- `.pbix` dashboard file
+- Dashboard screenshots
